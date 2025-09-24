@@ -1,0 +1,20 @@
+{
+  "employee": {
+    "weeklyHours": 40,
+    "pendingLeaves": 1,
+    "approvedTimesheets": 5,
+    "totalProjects": 3
+  },
+  "manager": {
+    "teamSize": 4,
+    "pendingApprovals": 3,
+    "completedReviews": 12,
+    "teamHours": 160
+  },
+  "hrManager": {
+    "totalEmployees": 6,
+    "pendingRequests": 5,
+    "activeProjects": 8,
+    "departmentCount": 2
+  }
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "1",
+    "employeeName": "John Doe",
+    "employeeId": "EMP001",
+    "leaveType": "Annual Leave",
+    "startDate": "2024-01-25",
+    "endDate": "2024-01-29",
+    "days": 5,
+    "reason": "Family vacation to Hawaii. Planning this trip for months with my wife and kids.",
+    "status": "pending",
+    "submittedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "2",
+    "employeeName": "Alice Johnson",
+    "employeeId": "EMP002",
+    "leaveType": "Sick Leave",
+    "startDate": "2024-01-18",
+    "endDate": "2024-01-19",
+    "days": 2,
+    "reason": "Flu symptoms and need to recover at home. Doctor recommended rest.",
+    "status": "pending",
+    "submittedAt": "2024-01-17T14:20:00Z"
+  },
+  {
+    "id": "3",
+    "employeeName": "Mike Chen",
+    "employeeId": "EMP003",
+    "leaveType": "Personal Leave",
+    "startDate": "2024-01-22",
+    "endDate": "2024-01-22",
+    "days": 1,
+    "reason": "Attending graduation ceremony for my daughter.",
+    "status": "approved",
+    "submittedAt": "2024-01-10T09:15:00Z",
+    "managerComments": "Approved. Congratulations on your daughter's graduation!"
+  },
+  {
+    "id": "4",
+    "employeeName": "Emily Davis",
+    "employeeId": "EMP004",
+    "leaveType": "Maternity Leave",
+    "startDate": "2024-02-01",
+    "endDate": "2024-04-30",
+    "days": 60,
+    "reason": "Maternity leave for new born baby. Doctor recommended 8 weeks minimum.",
+    "status": "pending",
+    "submittedAt": "2024-01-12T16:45:00Z"
+  },
+  {
+    "id": "5",
+    "employeeName": "Sarah Wilson",
+    "employeeId": "EMP005",
+    "leaveType": "Annual Leave",
+    "startDate": "2024-01-30",
+    "endDate": "2024-02-02",
+    "days": 4,
+    "reason": "Wedding anniversary celebration",
+    "status": "approved",
+    "submittedAt": "2024-01-14T11:20:00Z",
+    "managerComments": "Approved. Have a wonderful anniversary!"
+  }
+]

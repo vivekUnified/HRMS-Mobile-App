@@ -1,0 +1,116 @@
+[
+  {
+    "id": "1",
+    "employeeName": "John Doe",
+    "employeeId": "EMP001",
+    "date": "2024-01-15",
+    "totalHours": 8,
+    "entries": [
+      {
+        "project": "WO-2024-001",
+        "module": "Frontend",
+        "phase": "Development",
+        "activity": "React Components",
+        "hours": 6,
+        "billable": true,
+        "wfh": false,
+        "description": "Implemented user dashboard components"
+      },
+      {
+        "project": "WO-2024-001",
+        "module": "Backend",
+        "phase": "Testing",
+        "activity": "API Testing",
+        "hours": 2,
+        "billable": true,
+        "wfh": false,
+        "description": "Unit tests for user authentication"
+      }
+    ],
+    "status": "pending",
+    "submittedAt": "2024-01-15T17:30:00Z"
+  },
+  {
+    "id": "2",
+    "employeeName": "Alice Johnson",
+    "employeeId": "EMP002",
+    "date": "2024-01-15",
+    "totalHours": 7.5,
+    "entries": [
+      {
+        "project": "WO-2024-002",
+        "module": "Database",
+        "phase": "Design",
+        "activity": "Schema Design",
+        "hours": 4,
+        "billable": true,
+        "wfh": true,
+        "description": "Designed user table schema"
+      },
+      {
+        "project": "WO-2024-002",
+        "module": "Documentation",
+        "phase": "Planning",
+        "activity": "Requirements",
+        "hours": 3.5,
+        "billable": false,
+        "wfh": true,
+        "description": "Documented API requirements"
+      }
+    ],
+    "status": "pending",
+    "submittedAt": "2024-01-15T16:45:00Z"
+  },
+  {
+    "id": "3",
+    "employeeName": "Mike Chen",
+    "employeeId": "EMP003",
+    "date": "2024-01-14",
+    "totalHours": 8,
+    "entries": [
+      {
+        "project": "WO-2024-003",
+        "module": "Mobile",
+        "phase": "Development",
+        "activity": "UI Implementation",
+        "hours": 8,
+        "billable": true,
+        "wfh": false,
+        "description": "Mobile app login screen"
+      }
+    ],
+    "status": "approved",
+    "submittedAt": "2024-01-14T18:00:00Z"
+  },
+  {
+    "id": "4",
+    "employeeName": "Emily Davis",
+    "employeeId": "EMP004",
+    "date": "2024-01-16",
+    "totalHours": 6,
+    "entries": [
+      {
+        "project": "WO-2024-004",
+        "module": "Backend",
+        "phase": "Development",
+        "activity": "API Development",
+        "hours": 4,
+        "billable": true,
+        "wfh": true,
+        "description": "Developed user management APIs"
+      },
+      {
+        "project": "Internal",
+        "module": "Training",
+        "phase": "Learning",
+        "activity": "Technical Training",
+        "hours": 2,
+        "billable": false,
+        "wfh": true,
+        "description": "React training session"
+      }
+    ],
+    "status": "rejected",
+    "submittedAt": "2024-01-16T16:00:00Z"
+  }
+]

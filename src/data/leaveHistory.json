@@ -1,0 +1,82 @@
+{
+  "EMP001": [
+    {
+      "id": 1,
+      "type": "Annual Leave",
+      "startDate": "Dec 25, 2024",
+      "endDate": "Dec 27, 2024",
+      "days": 3,
+      "status": "Approved",
+      "reason": "Christmas holidays"
+    },
+    {
+      "id": 2,
+      "type": "Sick Leave",
+      "startDate": "Dec 15, 2024",
+      "endDate": "Dec 15, 2024",
+      "days": 1,
+      "status": "Approved",
+      "reason": "Medical appointment"
+    },
+    {
+      "id": 3,
+      "type": "Casual Leave",
+      "startDate": "Dec 10, 2024",
+      "endDate": "Dec 11, 2024",
+      "days": 2,
+      "status": "Pending",
+      "reason": "Personal work"
+    },
+    {
+      "id": 4,
+      "type": "Annual Leave",
+      "startDate": "Nov 28, 2024",
+      "endDate": "Nov 29, 2024",
+      "days": 2,
+      "status": "Approved",
+      "reason": "Thanksgiving break"
+    }
+  ],
+  "EMP002": [
+    {
+      "id": 5,
+      "type": "Sick Leave",
+      "startDate": "Dec 20, 2024",
+      "endDate": "Dec 20, 2024",
+      "days": 1,
+      "status": "Approved",
+      "reason": "Doctor appointment"
+    },
+    {
+      "id": 6,
+      "type": "Annual Leave",
+      "startDate": "Nov 15, 2024",
+      "endDate": "Nov 18, 2024",
+      "days": 4,
+      "status": "Approved",
+      "reason": "Weekend getaway"
+    }
+  ],
+  "EMP003": [
+    {
+      "id": 7,
+      "type": "Personal Leave",
+      "startDate": "Dec 22, 2024",
+      "endDate": "Dec 22, 2024",
+      "days": 1,
+      "status": "Approved",
+      "reason": "Daughter's graduation"
+    }
+  ],
+  "EMP004": [
+    {
+      "id": 8,
+      "type": "Maternity Leave",
+      "startDate": "Oct 01, 2024",
+      "endDate": "Nov 30, 2024",
+      "days": 30,
+      "status": "Approved",
+      "reason": "Maternity leave"
+    }
+  ]
+}
